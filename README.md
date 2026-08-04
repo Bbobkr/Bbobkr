@@ -1,14 +1,18 @@
-### Hi, I'm Abobkr Tagalden 👋
+# 💫 About Me:
+:<br><br>🔭 I'm currently working on<br>CareLink, a healthcare records web app built with Node.js, Express and SQLite — my final-year project<br><br>👯 I'm looking to collaborate on<br>Data engineering and machine learning projects, especially anything involving pipelines or NLP<br><br>🤝 I'm looking for help with<br>Deploying ML models to production and scaling data pipelines beyond small datasets<br><br>🌱 I'm currently learning<br>Retrieval-Augmented Generation, vector databases and cloud data workflows<br><br>💬 Ask me about<br>Python, PyTorch, SQL, building REST APIs with Flask, or turning messy data into something useful<br><br>⚡ Fun fact<br>I built and deployed my first full web app before I knew a single terminal command
 
-Software Engineer specialising in Data Analysis, based in Cyberjaya, Malaysia.
-Bachelor of Computer Science (Hons) — Software Engineering & Data Science, City University Malaysia.
 
-مهندس برمجيات متخصص في تحليل البيانات، سوداني الجنسية، مقيم في سايبرجايا بماليزيا.
+# 💻 Tech Stack:
+![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![R](https://img.shields.io/badge/r-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Expo](https://img.shields.io/badge/expo-1C1E24?style=for-the-badge&logo=expo&logoColor=#D04A37) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=Bbobkr&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=Bbobkr&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=Bbobkr&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
-- 🌐 Portfolio: [abobkrtagalden.com](https://abobkrtagalden.com)
-- 💼 LinkedIn: [abobkr-tagalden](https://www.linkedin.com/in/abobkr-tagalden-11091438a)
-- 📧 Email: abwbkrtajaldyn@gmail.com
+### ✍️ Random Dev Quote
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
-**Skills:** TypeScript · React · Python · SQL · Machine Learning · Data Visualization
+---
+[![](https://komarev.com/ghpvc/?username=Bbobkr&icon=0&color=0)](https://visitcount.itsvg.in)
 
-**Projects:** [HealthPass](https://github.com/Bbobkr/healthpass) · [CareLink](https://github.com/Bbobkr/carelink)
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
