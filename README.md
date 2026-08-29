@@ -1,4 +1,4 @@
-# 💫 About Me:
+💫 About Me:
 :<br><br>🔭 I'm currently working on<br>CareLink, a healthcare records web app built with Node.js, Express and SQLite — my final-year project<br><br>👯 I'm looking to collaborate on<br>Data engineering and machine learning projects, especially anything involving pipelines or NLP<br><br>🤝 I'm looking for help with<br>Deploying ML models to production and scaling data pipelines beyond small datasets<br><br>🌱 I'm currently learning<br>Retrieval-Augmented Generation, vector databases and cloud data workflows<br><br>💬 Ask me about<br>Python, PyTorch, SQL, building REST APIs with Flask, or turning messy data into something useful<br><br>⚡ Fun fact<br>I built and deployed my first full web app before I knew a single terminal command
 
 
